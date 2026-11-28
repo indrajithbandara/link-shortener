@@ -1,0 +1,51 @@
+:root {
+  color-scheme: light dark;
+  --bg: #F8F9F5;
+  --surface: #FFFFFF;
+  --border: #DCE4DD;
+  --text: #293630;
+  --text-dim: #596960;
+  --accent: #365B48;
+  --accent-tint: rgba(54, 91, 72, 0.08);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000000;
+    --surface: #0D0D0D;
+    --border: #252525;
+    --text: #F5F5F5;
+    --text-dim: #A5A5A5;
+    --accent: #79CDA5;
+    --accent-tint: rgba(121, 205, 165, 0.10);
+  }
+}
+* { box-sizing: border-box; }
+body { font: 16px/1.6 system-ui, -apple-system, sans-serif; margin: 0; background: var(--bg); color: var(--text); }
+main { max-width: 720px; margin: 6vh auto; padding: 20px; }
+h1 { margin: 0 0 6px; font-size: clamp(1.6rem, 4vw, 2.1rem); letter-spacing: -0.02em; }
+.lede { color: var(--text-dim); margin: 0 0 20px; }
+.filter-row { margin: 0 0 18px; }
+.filter-input {
+  width: 100%; padding: 11px 14px; border-radius: 10px;
+  border: 1px solid var(--border); background: var(--surface); color: var(--text); font: inherit;
+}
+.filter-input:focus-visible, button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.links-grid { display: grid; gap: 12px; }
+.link-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+  padding: 16px; overflow-wrap: anywhere;
+}
+.link-card[hidden] { display: none; }
+.link-card__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+.link-card__slug { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-weight: 600; color: var(--accent); text-decoration: none; font-size: 1.05rem; }
+.link-card__slug:hover { text-decoration: underline; }
+.link-card__title { font-weight: 600; margin: 6px 0 2px; }
+.link-card__url { margin: 0; font-size: 0.9rem; color: var(--text-dim); }
+button {
+  font: 500 0.88rem/1 system-ui, sans-serif; padding: 8px 12px; border-radius: 8px;
+  border: 1px solid var(--border); background: var(--accent-tint); color: var(--accent); cursor: pointer;
+}
+button:hover { border-color: var(--accent); }
+.status { min-height: 1.4em; font-size: 0.9rem; color: var(--accent); margin: 16px 0 8px; }
+.footer-note { font-size: 0.9rem; color: var(--text-dim); margin-top: 20px; }
+.footer-note a { color: var(--accent); }
