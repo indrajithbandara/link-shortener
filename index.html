@@ -1,1 +1,29 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Indrajith Bandara | Short Links</title><style>:root{color-scheme:light dark}body{font:16px system-ui;margin:0;background:#f8f9f5;color:#293630}main{max-width:640px;margin:8vh auto;padding:24px}article{background:white;border:1px solid #dce4dd;border-radius:14px;padding:16px;margin:12px 0;overflow-wrap:anywhere}a{color:#365b48}button{font:inherit;padding:8px 14px;border:1px solid #789587;border-radius:8px;background:transparent;color:inherit;cursor:pointer}p{line-height:1.6}@media(prefers-color-scheme:dark){body{background:#000;color:#eee}article{background:#0d0d0d;border-color:#252525}a{color:#79cda5}}</style></head><body><main><h1>Short links</h1><p>Indrajith Bandara · Personal link directory</p><section id="links"><article><a href="./in/">in</a> <button type="button" data-slug="in">Copy link</button><p>https://www.linkedin.com/in/indrajithbandara/</p></article><article><a href="./gh/">gh</a> <button type="button" data-slug="gh">Copy link</button><p>https://github.com/indrajithbandara</p></article><article><a href="./web/">web</a> <button type="button" data-slug="web">Copy link</button><p>https://indrajithbandara.is-a.dev/</p></article><article><a href="./apps/">apps</a> <button type="button" data-slug="apps">Copy link</button><p>https://indrajithbandara.is-a.dev/#projects</p></article></section><p id="status" role="status"></p><p>Links are maintained by the repository owner. <a href="https://github.com/indrajithbandara/link-shortener">Source repository</a></p></main><script>document.querySelectorAll('button[data-slug]').forEach(b=>b.addEventListener('click',async()=>{const u=new URL('./'+b.dataset.slug+'/',location.href).href;try{await navigator.clipboard.writeText(u);document.getElementById('status').textContent='Copied '+u}catch{document.getElementById('status').textContent=u}}))</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>Indrajith Bandara | Short Links</title>
+  <link rel="stylesheet" href="./assets/style.css">
+  <script src="./assets/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Short links</h1>
+    <p class="lede">Indrajith Bandara · Curated personal developer link directory (static, owner-maintained; no public link creation).</p>
+    <div class="filter-row">
+      <input id="filter" class="filter-input" type="search" placeholder="Filter curated links (e.g. github, voices, apps)..." aria-label="Filter curated links">
+    </div>
+    <section id="links" class="links-grid" aria-label="Curated short links">
+    <article class="link-card"><div class="link-card__head"><a class="link-card__slug" href="./web/">/web/</a><button type="button" data-slug="web">Copy link</button></div><p class="link-card__title">Portfolio Website</p><p class="link-card__url">https://indrajithbandara.is-a.dev/</p></article>
+      <article class="link-card"><div class="link-card__head"><a class="link-card__slug" href="./voices/">/voices/</a><button type="button" data-slug="voices">Copy link</button></div><p class="link-card__title">Professional Recommendations (36)</p><p class="link-card__url">https://indrajithbandara.is-a.dev/recommendations/</p></article>
+      <article class="link-card"><div class="link-card__head"><a class="link-card__slug" href="./apps/">/apps/</a><button type="button" data-slug="apps">Copy link</button></div><p class="link-card__title">Open-Source Projects</p><p class="link-card__url">https://indrajithbandara.is-a.dev/#projects</p></article>
+      <article class="link-card"><div class="link-card__head"><a class="link-card__slug" href="./gh/">/gh/</a><button type="button" data-slug="gh">Copy link</button></div><p class="link-card__title">GitHub Profile</p><p class="link-card__url">https://github.com/indrajithbandara</p></article>
+      <article class="link-card"><div class="link-card__head"><a class="link-card__slug" href="./in/">/in/</a><button type="button" data-slug="in">Copy link</button></div><p class="link-card__title">LinkedIn Profile</p><p class="link-card__url">https://www.linkedin.com/in/indrajithbandara/</p></article>
+    </section>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <p class="footer-note">Non-commercial, read-only static directory maintained by <a href="https://github.com/indrajithbandara/link-shortener" rel="noopener noreferrer">indrajithbandara</a>.</p>
+  </main>
+</body>
+</html>
